@@ -1,0 +1,32 @@
+Corpus NER Jurídico Colombiano — Grupo VI
+Copyright (c) 2026 Ronnie Rivera Valencia, Milton Rosas Tique
+
+Este corpus se distribuye bajo la licencia
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+Usted es libre de:
+  - Compartir: copiar y redistribuir el material en cualquier medio o formato.
+  - Adaptar: remezclar, transformar y construir a partir del material para
+    cualquier propósito, incluso comercialmente.
+
+Bajo los siguientes términos:
+  - Atribución: debe dar crédito de manera adecuada, brindar un enlace a la
+    licencia e indicar si se han realizado cambios.
+
+Texto legal completo de la licencia:
+https://creativecommons.org/licenses/by/4.0/legalcode.es
+
+NOTA SOBRE PROTECCIÓN DE DATOS
+------------------------------
+El corpus se construyó a partir de sentencias públicas del Consejo de Estado
+de Colombia (documentos públicos por mandato del art. 74 de la Constitución
+Política y del art. 57 de la Ley 1437 de 2011).
+
+Los nombres de las personas físicas que actúan como partes procesales
+(entidad PARTE) han sido ANONIMIZADOS mediante seudónimos ficticios y
+consistentes, en aplicación de la Ley 1581 de 2012 de Protección de Datos
+Personales de Colombia. Los nombres de magistrados (entidad JUEZ) se conservan
+por tratarse de funcionarios en ejercicio de una función pública, cuya
+identificación forma parte del carácter público de la providencia judicial.
+
+La anonimización cubre todas las entidades PARTE anotadas en el corpus.

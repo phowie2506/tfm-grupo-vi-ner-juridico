@@ -1,0 +1,17 @@
+# Entorno de ejecución: Google Colab (Python 3.10) con GPU NVIDIA T4
+# Versiones fijadas para reproducibilidad de los experimentos del TFM Grupo VI
+
+numpy==1.26.4
+spacy==3.7.4
+# Modelo de spaCy (instalar aparte):
+# https://github.com/explosion/spacy-models/releases/download/es_core_news_lg-3.7.0/es_core_news_lg-3.7.0-py3-none-any.whl
+transformers==4.44.0
+datasets==2.19.0
+seqeval==1.2.2
+accelerate==0.33.0
+evaluate==0.4.1
+matplotlib==3.9.0
+seaborn==0.13.2
+pandas==2.2.2
+scikit-learn
+typer>=0.12,<1.0

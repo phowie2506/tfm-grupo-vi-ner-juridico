@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Modelos y binarios pesados (subir por separado o con Git LFS si se desea)
+*.bin
+*.pt
+*.pth
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Datos sensibles - NUNCA subir el corpus SIN anonimizar
+project-20-at-*.conll
+corpus_200.json
+*_original.conll
+anon_map.json
